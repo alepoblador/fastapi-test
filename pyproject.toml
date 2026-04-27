@@ -1,0 +1,18 @@
+[project]
+name = "fastapi-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asgi-correlation-id>=4.3.4",
+    "fastapi[standard]>=0.136.0",
+    "torch>=2.11.0",
+    "transformers>=5.6.0",
+    "uvicorn>=0.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
